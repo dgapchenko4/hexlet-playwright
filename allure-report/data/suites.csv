@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1338","get started link","webkit","Mon Sep 15 00:11:06 MSK 2025","passed","Mon Sep 15 00:11:08 MSK 2025","","example.spec.js","",""
+"","710","has title","chromium","Mon Sep 15 00:11:06 MSK 2025","passed","Mon Sep 15 00:11:07 MSK 2025","","example.spec.js","",""
+"","1401","has title","firefox","Mon Sep 15 00:11:07 MSK 2025","passed","Mon Sep 15 00:11:09 MSK 2025","","example.spec.js","",""
+"","985","has title","webkit","Mon Sep 15 00:11:08 MSK 2025","passed","Mon Sep 15 00:11:09 MSK 2025","","example.spec.js","",""
+"","1048","get started link","chromium","Mon Sep 15 00:11:05 MSK 2025","passed","Mon Sep 15 00:11:06 MSK 2025","","example.spec.js","",""
+"","1745","get started link","firefox","Mon Sep 15 00:11:05 MSK 2025","passed","Mon Sep 15 00:11:07 MSK 2025","","example.spec.js","",""
